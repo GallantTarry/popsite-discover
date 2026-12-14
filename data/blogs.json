@@ -2373,5 +2373,59 @@
         "status": "active",
         "added_date": "2026-12-11",
         "lang": "zh"
+    },
+    {
+        "name": "Luyao Zhang",
+        "url": "https://zhangluyao.com/",
+        "description": "Luyao's blog",
+        "rss": "https://zhangluyao.com/index.xml",
+        "status": "active",
+        "added_date": "2026-12-14",
+        "lang": "zh"
+    },
+    {
+        "name": "丘卡饮品店",
+        "url": "https://blog.zerolacqua.top/",
+        "description": "要不要来点喝的呀？",
+        "rss": "https://blog.zerolacqua.top/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-14",
+        "lang": "zh"
+    },
+    {
+        "name": "叫我某T",
+        "url": "https://mout.me/",
+        "description": "",
+        "rss": "https://blog.mout.me/feed",
+        "status": "active",
+        "added_date": "2026-12-14",
+        "lang": "zh"
+    },
+    {
+        "name": "繁星点点",
+        "url": "https://blog.52013120.xyz/",
+        "description": "记录点点滴滴",
+        "rss": "https://blog.52013120.xyz/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-14",
+        "lang": "zh"
+    },
+    {
+        "name": "Code Life",
+        "url": "https://www.boris1993.com/",
+        "description": "Boris has arrived!",
+        "rss": "https://www.boris1993.com/rss2.xml",
+        "status": "active",
+        "added_date": "2026-12-14",
+        "lang": "zh"
+    },
+    {
+        "name": "酷酷的白",
+        "url": "https://bducds.com/",
+        "description": "酷酷的白(原小白安全博客)是由WordPress博客程序创建的网站 ，本站不再专注某一特定内容发布，随缘发布文章，情怀建站罢了。",
+        "rss": "https://bducds.com/feed/",
+        "status": "active",
+        "added_date": "2026-12-14",
+        "lang": "zh"
     }
 ]
